@@ -52,7 +52,7 @@ coveralls: test
 	uv run coverage lcov -o ./coverage/lcov.info
 
 test-integration:
-	uv run pytest -vv -s -m "integration"
+	uv run --env-file .env pytest -vv -s -m "integration"
 
 ###############################
 # Code linting and formatting
